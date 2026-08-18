@@ -1,0 +1,254 @@
+/* =========================================
+   ORDER SECTION
+========================================= */
+
+.order {
+  width: 100%;
+  background: #050505;
+  color: #ffffff;
+  padding: 140px 0;
+  border-top: 1px solid rgba(212, 175, 55, 0.15);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.order-container {
+  width: min(1400px, 90%);
+  margin: 0 auto;
+}
+
+
+/* =========================================
+   SECTION LABEL
+========================================= */
+
+.order-label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  margin-bottom: 85px;
+
+  color: #ffffff;
+
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+
+  letter-spacing: 0.18em;
+}
+
+.order-label span:first-child {
+  color: #d4af37;
+  font-size: 12px;
+}
+
+.order-line {
+  width: 55px;
+  height: 1px;
+
+  background: #d4af37;
+
+  opacity: 0.7;
+}
+
+
+/* =========================================
+   MAIN
+========================================= */
+
+.order-main {
+  display: grid;
+
+  grid-template-columns: 1.2fr 0.8fr;
+
+  gap: 100px;
+
+  align-items: center;
+}
+
+.order-heading {
+  display: flex;
+  flex-direction: column;
+
+  font-family: "Manrope", sans-serif;
+
+  font-size: clamp(70px, 9vw, 145px);
+
+  line-height: 0.82;
+
+  letter-spacing: -0.07em;
+}
+
+.order-heading span {
+  font-weight: 400;
+}
+
+.order-heading strong {
+  color: #d4af37;
+  font-weight: 800;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.order-content {
+  max-width: 450px;
+}
+
+.order-content p {
+  margin-bottom: 40px;
+
+  color: rgba(255, 255, 255, 0.58);
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 15px;
+
+  line-height: 1.8;
+}
+
+
+/* =========================================
+   ORDER BUTTON
+========================================= */
+
+.order-button {
+  min-width: 220px;
+  height: 58px;
+
+  padding: 0 28px;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  background: #d4af37;
+
+  color: #050505;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 10px;
+
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+
+  text-decoration: none;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.order-button:hover {
+  background: #f0d477;
+
+  transform: translateY(-3px);
+}
+
+
+/* =========================================
+   BOTTOM
+========================================= */
+
+.order-bottom {
+  margin-top: 100px;
+
+  padding-top: 22px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+  color: rgba(255, 255, 255, 0.35);
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 8px;
+
+  font-weight: 700;
+
+  letter-spacing: 1.6px;
+}
+
+.order-bottom span:first-child {
+  color: #d4af37;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .order {
+    padding: 110px 0;
+  }
+
+  .order-main {
+    grid-template-columns: 1fr;
+
+    gap: 55px;
+  }
+
+  .order-heading {
+    font-size: clamp(65px, 13vw, 110px);
+  }
+
+  .order-content {
+    max-width: 600px;
+  }
+
+  .order-bottom {
+    margin-top: 75px;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .order {
+    padding: 85px 0;
+  }
+
+  .order-container {
+    width: 88%;
+  }
+
+  .order-label {
+    margin-bottom: 60px;
+  }
+
+  .order-heading {
+    font-size: 64px;
+  }
+
+  .order-content p {
+    font-size: 14px;
+  }
+
+  .order-button {
+    width: 100%;
+    height: 56px;
+  }
+
+  .order-bottom {
+    margin-top: 60px;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 12px;
+  }
+}

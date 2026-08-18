@@ -1,0 +1,462 @@
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  z-index: 1000;
+
+  color: #ffffff;
+  background: transparent;
+
+  transition:
+    background 0.4s ease,
+    backdrop-filter 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.navbar-scrolled {
+  background: rgba(5, 5, 5, 0.88);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border-bottom: 1px solid rgba(212, 175, 55, 0.12);
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.navbar-container {
+  width: 100%;
+  max-width: 1500px;
+
+  height: 82px;
+
+  margin: 0 auto;
+  padding: 0 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: #ffffff;
+  text-decoration: none;
+
+  flex-shrink: 0;
+}
+
+.navbar-logo-mark {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #d4af37;
+
+  color: #d4af37;
+
+  font-family: "Manrope", sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1;
+
+  transform: rotate(45deg);
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.navbar-logo-mark span {
+  display: block;
+  transform: rotate(-45deg);
+}
+
+.navbar-logo:hover .navbar-logo-mark {
+  background: #d4af37;
+  color: #050505;
+}
+
+.navbar-logo-text {
+  display: flex;
+  flex-direction: column;
+
+  line-height: 1;
+}
+
+.navbar-logo-text span {
+  font-family: "Manrope", sans-serif;
+
+  font-size: 15px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+}
+
+.navbar-logo-text small {
+  margin-top: 5px;
+
+  color: #d4af37;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 6px;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+
+/* =========================================
+   DESKTOP LINKS
+========================================= */
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+
+  gap: 38px;
+
+  margin-left: auto;
+  margin-right: 40px;
+}
+
+.navbar-links a {
+  position: relative;
+
+  color: rgba(255, 255, 255, 0.55);
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 9px;
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+
+  text-decoration: none;
+
+  transition: color 0.3s ease;
+}
+
+.navbar-links a::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: -8px;
+
+  width: 0;
+  height: 1px;
+
+  background: #d4af37;
+
+  transition: width 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: #ffffff;
+}
+
+.navbar-links a:hover::after {
+  width: 100%;
+}
+
+
+/* =========================================
+   ORDER BUTTON
+========================================= */
+
+.navbar-order {
+  min-width: 105px;
+  height: 38px;
+
+  padding: 0 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #d4af37;
+  color: #050505;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  letter-spacing: 1.5px;
+
+  text-decoration: none;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.navbar-order:hover {
+  background: #f0d477;
+
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   MOBILE MENU BUTTON
+========================================= */
+
+.navbar-menu-button {
+  display: none;
+
+  width: 42px;
+  height: 42px;
+
+  padding: 0;
+
+  border: 1px solid rgba(212, 175, 55, 0.4);
+
+  background: transparent;
+
+  cursor: pointer;
+
+  position: relative;
+}
+
+.navbar-menu-button span {
+  position: absolute;
+
+  left: 11px;
+
+  width: 18px;
+  height: 1px;
+
+  background: #d4af37;
+
+  transition:
+    transform 0.3s ease,
+    top 0.3s ease;
+}
+
+.navbar-menu-button span:first-child {
+  top: 16px;
+}
+
+.navbar-menu-button span:last-child {
+  top: 24px;
+}
+
+.navbar-menu-button.active span:first-child {
+  top: 20px;
+  transform: rotate(45deg);
+}
+
+.navbar-menu-button.active span:last-child {
+  top: 20px;
+  transform: rotate(-45deg);
+}
+
+
+/* =========================================
+   MOBILE MENU
+========================================= */
+
+.mobile-menu {
+  display: none;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+  .navbar-container {
+    padding: 0 35px;
+  }
+
+  .navbar-links {
+    gap: 24px;
+    margin-right: 25px;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 850px) {
+  .navbar-container {
+    height: 72px;
+    padding: 0 22px;
+  }
+
+  .navbar-links,
+  .navbar-order {
+    display: none;
+  }
+
+  .navbar-menu-button {
+    display: block;
+  }
+
+
+  /* Mobile Dropdown */
+
+  .mobile-menu {
+    position: absolute;
+
+    top: 72px;
+    left: 0;
+
+    width: 100%;
+
+    padding: 25px 22px 30px;
+
+    background: rgba(5, 5, 5, 0.97);
+
+    border-top: 1px solid rgba(212, 175, 55, 0.12);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    display: block;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(-10px);
+
+    transition:
+      opacity 0.3s ease,
+      visibility 0.3s ease,
+      transform 0.3s ease;
+  }
+
+  .mobile-menu.open {
+    opacity: 1;
+    visibility: visible;
+
+    transform: translateY(0);
+  }
+
+  .mobile-menu nav {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .mobile-menu nav a {
+    min-height: 62px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+    color: #ffffff;
+
+    font-family: "Manrope", sans-serif;
+
+    font-size: 24px;
+    font-weight: 700;
+
+    letter-spacing: -0.5px;
+
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+  }
+
+  .mobile-menu nav a span {
+    color: #d4af37;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 8px;
+
+    letter-spacing: 1px;
+  }
+
+  .mobile-menu nav a:hover {
+    color: #d4af37;
+  }
+
+
+  /* Mobile Order */
+
+  .mobile-order {
+    height: 55px;
+
+    margin-top: 25px;
+    padding: 0 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #d4af37;
+    color: #050505;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: 9px;
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    text-decoration: none;
+
+    transition:
+      background 0.3s ease,
+      transform 0.3s ease;
+  }
+
+  .mobile-order:hover {
+    background: #f0d477;
+  }
+}
+
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media (max-width: 400px) {
+  .navbar-container {
+    padding: 0 18px;
+  }
+
+  .navbar-logo-text span {
+    font-size: 13px;
+  }
+
+  .navbar-logo-mark {
+    width: 34px;
+    height: 34px;
+
+    font-size: 16px;
+  }
+}

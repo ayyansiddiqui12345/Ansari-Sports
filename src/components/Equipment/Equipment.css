@@ -1,0 +1,556 @@
+/* =========================================
+   EQUIPMENT
+========================================= */
+
+.equipment {
+  width: 100%;
+  background: #050505;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.equipment-container {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+
+  padding: 130px 55px 150px;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.equipment-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  padding-bottom: 45px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.equipment-label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  color: rgba(255, 255, 255, 0.4);
+
+  font-family: "Inter", sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+
+  letter-spacing: 2px;
+}
+
+.equipment-label span:first-child {
+  color: #d4af37;
+}
+
+.equipment-label-line {
+  width: 35px;
+  height: 1px;
+
+  background: #d4af37;
+}
+
+.equipment-heading {
+  display: flex;
+  flex-direction: column;
+
+  text-align: right;
+
+  font-family: "Manrope", sans-serif;
+
+  font-size: clamp(55px, 7vw, 105px);
+  line-height: 0.82;
+
+  font-weight: 800;
+
+  letter-spacing: -5px;
+}
+
+.equipment-heading span {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.equipment-heading strong {
+  color: #d4af37;
+  font-weight: 800;
+}
+
+
+/* =========================================
+   INTRO
+========================================= */
+
+.equipment-intro {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  padding: 55px 0;
+}
+
+.equipment-intro p {
+  max-width: 520px;
+
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.55);
+
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+
+  line-height: 1.9;
+}
+
+.equipment-intro span {
+  color: #d4af37;
+
+  font-family: "Inter", sans-serif;
+  font-size: 8px;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+
+/* =========================================
+   EQUIPMENT LIST
+========================================= */
+
+.equipment-list {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+/* =========================================
+   CARD
+========================================= */
+
+.equipment-card {
+  display: grid;
+
+  grid-template-columns: 38% 62%;
+
+  min-height: 300px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+  overflow: hidden;
+}
+
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.equipment-image {
+  position: relative;
+
+  height: 300px;
+
+  overflow: hidden;
+}
+
+.equipment-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  display: block;
+
+  filter: grayscale(100%);
+
+  transform: scale(1.03);
+
+  transition:
+    transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1),
+    filter 0.6s ease;
+}
+
+.equipment-card:hover .equipment-image img {
+  transform: scale(1.08);
+
+  filter: grayscale(0%);
+}
+
+.equipment-image-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.15),
+    rgba(0, 0, 0, 0.5)
+  );
+}
+
+.equipment-number {
+  position: absolute;
+
+  top: 22px;
+  left: 22px;
+
+  color: #d4af37;
+
+  font-family: "Inter", sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+
+  letter-spacing: 1px;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.equipment-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 45px 45px 45px 55px;
+
+  background: #080808;
+
+  transition: background 0.4s ease;
+}
+
+.equipment-card:hover .equipment-content {
+  background: #0d0d0d;
+}
+
+.equipment-content h3 {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-family: "Manrope", sans-serif;
+
+  font-size: clamp(27px, 3vw, 42px);
+
+  font-weight: 700;
+
+  letter-spacing: -1.5px;
+}
+
+.equipment-content p {
+  margin: 13px 0 0;
+
+  color: rgba(255, 255, 255, 0.3);
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 8px;
+
+  font-weight: 600;
+
+  letter-spacing: 1.5px;
+}
+
+
+/* =========================================
+   LINK
+========================================= */
+
+.equipment-link {
+  width: 48px;
+  height: 48px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(212, 175, 55, 0.4);
+
+  color: #d4af37;
+
+  text-decoration: none;
+
+  font-size: 17px;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.equipment-link span:first-child {
+  display: none;
+}
+
+.equipment-link:hover {
+  background: #d4af37;
+  color: #050505;
+
+  transform: rotate(45deg);
+}
+
+
+/* =========================================
+   BOTTOM BANNER
+========================================= */
+
+.equipment-banner {
+  position: relative;
+
+  margin-top: 100px;
+
+  min-height: 230px;
+
+  display: grid;
+
+  grid-template-columns: 100px 1fr auto;
+
+  align-items: center;
+
+  gap: 35px;
+
+  padding: 40px 45px;
+
+  border: 1px solid rgba(212, 175, 55, 0.22);
+
+  background:
+    radial-gradient(
+      circle at 75% 50%,
+      rgba(212, 175, 55, 0.08),
+      transparent 35%
+    ),
+    #090909;
+}
+
+.equipment-banner-number {
+  align-self: flex-start;
+
+  padding-top: 5px;
+
+  color: #d4af37;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 9px;
+
+  font-weight: 600;
+
+  letter-spacing: 1px;
+}
+
+.equipment-banner-content > span {
+  display: block;
+
+  margin-bottom: 13px;
+
+  color: #d4af37;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 8px;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+.equipment-banner-content h3 {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-family: "Manrope", sans-serif;
+
+  font-size: clamp(32px, 4vw, 55px);
+
+  line-height: 0.9;
+
+  letter-spacing: -2px;
+}
+
+.equipment-banner-content h3 strong {
+  color: #d4af37;
+}
+
+.equipment-banner-button {
+  min-width: 170px;
+  min-height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 25px;
+
+  padding: 0 20px;
+
+  background: #d4af37;
+
+  color: #050505;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 8px;
+
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+
+  text-decoration: none;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.equipment-banner-button:hover {
+  background: #f0d477;
+
+  transform: translateY(-3px);
+}
+
+.equipment-banner-button span:last-child {
+  font-size: 17px;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+
+  .equipment-container {
+    padding-left: 35px;
+    padding-right: 35px;
+  }
+
+  .equipment-card {
+    grid-template-columns: 42% 58%;
+  }
+
+  .equipment-content {
+    padding: 35px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 800px) {
+
+  .equipment-container {
+    padding: 90px 22px 100px;
+  }
+
+  .equipment-header {
+    display: block;
+
+    padding-bottom: 35px;
+  }
+
+  .equipment-heading {
+    margin-top: 40px;
+
+    text-align: left;
+
+    font-size: 65px;
+  }
+
+  .equipment-intro {
+    display: block;
+
+    padding: 40px 0;
+  }
+
+  .equipment-intro p {
+    font-size: 12px;
+  }
+
+  .equipment-intro span {
+    display: block;
+
+    margin-top: 25px;
+  }
+
+  .equipment-card {
+    display: block;
+
+    min-height: auto;
+  }
+
+  .equipment-image {
+    height: 300px;
+  }
+
+  .equipment-content {
+    min-height: 170px;
+
+    padding: 28px 22px;
+  }
+
+  .equipment-content h3 {
+    font-size: 28px;
+  }
+
+  .equipment-banner {
+    display: block;
+
+    margin-top: 70px;
+
+    padding: 30px 25px;
+  }
+
+  .equipment-banner-number {
+    margin-bottom: 45px;
+  }
+
+  .equipment-banner-content h3 {
+    font-size: 40px;
+  }
+
+  .equipment-banner-button {
+    width: 100%;
+
+    margin-top: 35px;
+  }
+
+}
+
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media (max-width: 400px) {
+
+  .equipment-container {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .equipment-heading {
+    font-size: 58px;
+
+    letter-spacing: -4px;
+  }
+
+  .equipment-image {
+    height: 260px;
+  }
+
+  .equipment-banner-content h3 {
+    font-size: 35px;
+  }
+
+}

@@ -1,0 +1,470 @@
+/* =========================================
+   ABOUT SECTION
+========================================= */
+
+.about {
+  position: relative;
+
+  width: 100%;
+
+  background: #050505;
+
+  color: #ffffff;
+
+  overflow: hidden;
+}
+
+.about-container {
+  width: 100%;
+  max-width: 1500px;
+
+  margin: 0 auto;
+
+  padding: 130px 55px 150px;
+}
+
+
+/* =========================================
+   TOP
+========================================= */
+
+.about-top {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding-bottom: 28px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.about-label {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  color: rgba(255, 255, 255, 0.5);
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 9px;
+
+  font-weight: 600;
+
+  letter-spacing: 2px;
+}
+
+.about-label span:first-child {
+  color: #d4af37;
+}
+
+.about-label-line {
+  width: 35px;
+  height: 1px;
+
+  background: #d4af37;
+}
+
+.about-location {
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  color: rgba(255, 255, 255, 0.35);
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 8px;
+
+  font-weight: 600;
+
+  letter-spacing: 2px;
+}
+
+.location-dot {
+  width: 5px;
+  height: 5px;
+
+  border-radius: 50%;
+
+  background: #d4af37;
+
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.7);
+}
+
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.about-main {
+  display: grid;
+
+  grid-template-columns: 1.2fr 1fr;
+
+  gap: 100px;
+
+  padding: 100px 0;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.about-heading h2 {
+  margin: 0;
+
+  font-family: "Manrope", sans-serif;
+
+  font-size: clamp(65px, 8vw, 120px);
+
+  line-height: 0.88;
+
+  letter-spacing: -5px;
+
+  font-weight: 800;
+}
+
+.about-heading h2 span {
+  color: #d4af37;
+}
+
+
+/* =========================================
+   TEXT
+========================================= */
+
+.about-text {
+  max-width: 510px;
+
+  padding-top: 10px;
+}
+
+.about-intro {
+  margin: 0 0 25px;
+
+  color: rgba(255, 255, 255, 0.85);
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 18px;
+
+  line-height: 1.7;
+
+  font-weight: 400;
+}
+
+.about-text p:not(.about-intro) {
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.43);
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 13px;
+
+  line-height: 1.9;
+}
+
+
+/* =========================================
+   LINK
+========================================= */
+
+.about-link {
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 25px;
+
+  margin-top: 40px;
+
+  padding-bottom: 10px;
+
+  border-bottom: 1px solid #d4af37;
+
+  color: #d4af37;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 9px;
+
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+
+  text-decoration: none;
+
+  transition:
+    gap 0.3s ease,
+    color 0.3s ease;
+}
+
+.about-link:hover {
+  gap: 35px;
+
+  color: #f0d477;
+}
+
+.about-link-arrow {
+  font-size: 16px;
+}
+
+
+/* =========================================
+   DIVIDER
+========================================= */
+
+.about-divider {
+  width: 100%;
+
+  height: 1px;
+
+  background: rgba(255, 255, 255, 0.1);
+}
+
+
+/* =========================================
+   STATS
+========================================= */
+
+.about-stats {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.about-stat {
+  display: grid;
+
+  grid-template-columns: 35px 1fr;
+
+  gap: 20px;
+
+  padding: 45px 35px 45px 0;
+}
+
+.about-stat + .about-stat {
+  padding-left: 35px;
+
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stat-number {
+  color: #d4af37;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 9px;
+
+  font-weight: 600;
+
+  letter-spacing: 1px;
+}
+
+.about-stat h3 {
+  margin: 0 0 12px;
+
+  color: #ffffff;
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+.about-stat p {
+  margin: 0;
+
+  max-width: 260px;
+
+  color: rgba(255, 255, 255, 0.4);
+
+  font-family: "Inter", sans-serif;
+
+  font-size: 11px;
+
+  line-height: 1.7;
+}
+
+
+/* =========================================
+   BOTTOM STATEMENT
+========================================= */
+
+.about-statement {
+  position: relative;
+
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 25px;
+
+  padding-top: 100px;
+}
+
+.statement-mark {
+  color: #d4af37;
+
+  font-family: Georgia, serif;
+
+  font-size: 80px;
+
+  line-height: 0.7;
+}
+
+.about-statement p {
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.25);
+
+  font-family: "Manrope", sans-serif;
+
+  font-size: clamp(28px, 4vw, 55px);
+
+  line-height: 1;
+
+  font-weight: 700;
+
+  letter-spacing: -2px;
+}
+
+.about-statement p span {
+  color: #ffffff;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+
+  .about-container {
+    padding-left: 35px;
+    padding-right: 35px;
+  }
+
+  .about-main {
+    gap: 60px;
+  }
+
+  .about-heading h2 {
+    font-size: clamp(55px, 8vw, 90px);
+
+    letter-spacing: -4px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 800px) {
+
+  .about-container {
+    padding: 90px 22px 100px;
+  }
+
+  .about-location {
+    display: none;
+  }
+
+  .about-main {
+    display: block;
+
+    padding: 65px 0;
+  }
+
+  .about-heading h2 {
+    font-size: clamp(58px, 16vw, 90px);
+
+    letter-spacing: -4px;
+  }
+
+  .about-text {
+    padding-top: 45px;
+  }
+
+  .about-intro {
+    font-size: 16px;
+  }
+
+  .about-text p:not(.about-intro) {
+    font-size: 12px;
+  }
+
+  .about-stats {
+    display: block;
+  }
+
+  .about-stat,
+  .about-stat + .about-stat {
+    grid-template-columns: 30px 1fr;
+
+    padding: 30px 0;
+
+    border-left: none;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .about-stat:last-child {
+    border-bottom: none;
+  }
+
+  .about-statement {
+    padding-top: 70px;
+
+    gap: 15px;
+  }
+
+  .statement-mark {
+    font-size: 55px;
+  }
+
+  .about-statement p {
+    font-size: clamp(25px, 8vw, 42px);
+
+    letter-spacing: -1px;
+  }
+
+}
+
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media (max-width: 400px) {
+
+  .about-container {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .about-heading h2 {
+    font-size: 58px;
+  }
+
+  .about-statement p {
+    font-size: 27px;
+  }
+
+}
