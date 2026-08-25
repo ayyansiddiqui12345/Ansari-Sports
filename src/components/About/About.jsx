@@ -3,20 +3,21 @@ import "./About.css";
 function About() {
   return (
     <section className="about" id="about">
+
       <div className="about-container">
 
-        {/* Section Header */}
-        <div className="about-top">
+        {/* Top Bar */}
+        <div className="about-header">
 
-          <div className="about-label">
-            <span>01</span>
-            <span className="about-label-line"></span>
-            <span>ABOUT US</span>
+          <div className="about-eyebrow">
+            <span className="about-number">02</span>
+            <span className="about-line"></span>
+            <span>THE PRIME GEAR STANDARD</span>
           </div>
 
           <div className="about-location">
-            <span className="location-dot"></span>
-            KARACHI, PAKISTAN
+            <span className="location-pulse"></span>
+            KARACHI / PAKISTAN
           </div>
 
         </div>
@@ -25,35 +26,45 @@ function About() {
         {/* Main Content */}
         <div className="about-main">
 
+          {/* Heading */}
           <div className="about-heading">
 
+            <span className="about-small-title">
+              WHO WE ARE
+            </span>
+
             <h2>
-              BUILT FOR
-              <br />
-              <span>THE GAME.</span>
+              MADE
+              <span>FOR</span>
+              <strong>THE GAME.</strong>
             </h2>
 
           </div>
 
 
-          <div className="about-text">
+          {/* Text */}
+          <div className="about-content">
 
-            <p className="about-intro">
-              Ansari Sports Shop is dedicated to providing athletes,
-              players, and sports enthusiasts with quality equipment
-              and accessories they can rely on.
+            <p className="about-lead">
+              Prime Gear is your destination for quality sports
+              equipment, built for players who take their game
+              seriously.
             </p>
 
-            <p>
-              From everyday training to competitive matches, we bring
-              together a wide range of sports essentials under one
-              roof. Our focus is simple — quality products, honest
-              service, and helping you find the right gear for your game.
+            <p className="about-description">
+              From the first training session to match day,
+              we bring together reliable equipment and essential
+              sports gear across multiple disciplines. Our goal
+              is simple — give every athlete access to gear they
+              can trust.
             </p>
 
-            <a href="#equipment" className="about-link">
-              <span>DISCOVER OUR EQUIPMENT</span>
-              <span className="about-link-arrow">↗</span>
+            <a
+              href="#equipment"
+              className="about-button"
+            >
+              <span>EXPLORE OUR GEAR</span>
+              <span>↗</span>
             </a>
 
           </div>
@@ -61,69 +72,105 @@ function About() {
         </div>
 
 
-        {/* Divider */}
-        <div className="about-divider"></div>
+        {/* Maroon Statement */}
+        <div className="about-highlight">
+
+          <div className="highlight-mark">
+            PG
+          </div>
+
+          <div className="highlight-content">
+
+            <span>OUR PHILOSOPHY</span>
+
+            <h3>
+              YOUR PERFORMANCE
+              <br />
+              <strong>STARTS WITH YOUR GEAR.</strong>
+            </h3>
+
+          </div>
+
+          <div className="highlight-arrow">
+            ↗
+          </div>
+
+        </div>
 
 
-        {/* Stats */}
-        <div className="about-stats">
+        {/* Values */}
+        <div className="about-values">
 
-          <div className="about-stat">
-            <span className="stat-number">01</span>
+          <div className="value-card">
 
-            <div>
-              <h3>QUALITY</h3>
-              <p>
-                Sports gear selected with performance and durability
-                in mind.
-              </p>
+            <div className="value-top">
+              <span>01</span>
+              <span>◆</span>
             </div>
+
+            <h3>QUALITY</h3>
+
+            <p>
+              Equipment selected with durability,
+              performance, and reliability in mind.
+            </p>
+
           </div>
 
 
-          <div className="about-stat">
-            <span className="stat-number">02</span>
+          <div className="value-card">
 
-            <div>
-              <h3>VARIETY</h3>
-              <p>
-                Equipment and accessories for multiple sports and
-                activities.
-              </p>
+            <div className="value-top">
+              <span>02</span>
+              <span>◆</span>
             </div>
+
+            <h3>VARIETY</h3>
+
+            <p>
+              A growing selection of gear for
+              different sports, players, and goals.
+            </p>
+
           </div>
 
 
-          <div className="about-stat">
-            <span className="stat-number">03</span>
+          <div className="value-card">
 
-            <div>
-              <h3>TRUST</h3>
-              <p>
-                Personal service focused on helping customers find
-                the right gear.
-              </p>
+            <div className="value-top">
+              <span>03</span>
+              <span>◆</span>
             </div>
+
+            <h3>TRUST</h3>
+
+            <p>
+              Straightforward service focused on
+              helping you find the right equipment.
+            </p>
+
           </div>
 
         </div>
 
 
         {/* Bottom Statement */}
-        <div className="about-statement">
+        <div className="about-footer">
 
-          <span className="statement-mark">“</span>
+          <div className="footer-line"></div>
 
           <p>
-            YOUR GAME.
-            <span> YOUR GEAR.</span>
-            <br />
-            YOUR NEXT MOVE.
+            GEAR UP.
+            <span> PLAY HARD.</span>
+            <strong> STAY PRIME.</strong>
           </p>
+
+          <div className="footer-line"></div>
 
         </div>
 
       </div>
+
     </section>
   );
 }

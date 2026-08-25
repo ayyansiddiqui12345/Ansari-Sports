@@ -7,7 +7,7 @@ function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY > 40);
+      setScrolled(window.scrollY > 30);
     };
 
     window.addEventListener("scroll", handleScroll);
@@ -21,55 +21,55 @@ function Navbar() {
     setMenuOpen(false);
   };
 
+  const toggleMenu = () => {
+    setMenuOpen((prev) => !prev);
+  };
+
   return (
     <header
-      className={`navbar ${scrolled ? "navbar-scrolled" : ""} ${
-        menuOpen ? "navbar-menu-open" : ""
-      }`}
+      className={`navbar ${
+        scrolled ? "navbar-scrolled" : ""
+      } ${menuOpen ? "navbar-menu-open" : ""}`}
     >
       <div className="navbar-container">
 
-        {/* Logo */}
-        <a
-          href="#home"
-          className="navbar-logo"
-          onClick={closeMenu}
-        >
-          <div className="navbar-logo-mark">
-            <span>A</span>
+        {/* Brand */}
+        <a href="#home" className="navbar-brand" onClick={closeMenu}>
+          <div className="brand-mark">
+            <span>P</span>
+            <span>G</span>
           </div>
 
-          <div className="navbar-logo-text">
-            <span>ANSARI</span>
-            <small>SPORTS SHOP</small>
+          <div className="brand-name">
+            <strong>PRIME</strong>
+            <span>GEAR</span>
           </div>
         </a>
 
         {/* Desktop Navigation */}
         <nav className="navbar-links">
-          <a href="#about">ABOUT</a>
-          <a href="#sports">SPORTS</a>
-          <a href="#equipment">EQUIPMENT</a>
-          <a href="#order">ORDER</a>
-          <a href="#contact">FIND US</a>
+          <a href="#about">About</a>
+          <a href="#sports">Sports</a>
+          <a href="#equipment">Equipment</a>
+          <a href="#order">Order</a>
+          <a href="#contact">Find Us</a>
         </nav>
 
-        {/* Order Button */}
+        {/* Desktop CTA */}
         <a
           href="https://wa.me/923158171101"
           target="_blank"
           rel="noopener noreferrer"
-          className="navbar-order"
+          className="navbar-cta"
         >
-          <span>ORDER</span>
+          <span>Order Now</span>
+          <span className="cta-arrow">↗</span>
         </a>
 
         {/* Mobile Menu Button */}
         <button
-          className={`navbar-menu-button ${
-            menuOpen ? "active" : ""
-          }`}
-          onClick={() => setMenuOpen(!menuOpen)}
+          className={`menu-toggle ${menuOpen ? "active" : ""}`}
+          onClick={toggleMenu}
           aria-label="Toggle navigation menu"
           aria-expanded={menuOpen}
         >
@@ -78,44 +78,59 @@ function Navbar() {
         </button>
       </div>
 
-      {/* Mobile Navigation */}
+      {/* Mobile Menu */}
       <div className={`mobile-menu ${menuOpen ? "open" : ""}`}>
-        <nav>
-          <a href="#about" onClick={closeMenu}>
-            <span>01</span>
-            ABOUT
+        <div className="mobile-menu-inner">
+
+          <div className="mobile-menu-label">
+            <span>MENU</span>
+            <span>PRIME GEAR</span>
+          </div>
+
+          <nav className="mobile-links">
+            <a href="#about" onClick={closeMenu}>
+              <span className="link-number">01</span>
+              <span>About</span>
+              <span className="link-arrow">↗</span>
+            </a>
+
+            <a href="#sports" onClick={closeMenu}>
+              <span className="link-number">02</span>
+              <span>Sports</span>
+              <span className="link-arrow">↗</span>
+            </a>
+
+            <a href="#equipment" onClick={closeMenu}>
+              <span className="link-number">03</span>
+              <span>Equipment</span>
+              <span className="link-arrow">↗</span>
+            </a>
+
+            <a href="#order" onClick={closeMenu}>
+              <span className="link-number">04</span>
+              <span>Order</span>
+              <span className="link-arrow">↗</span>
+            </a>
+
+            <a href="#contact" onClick={closeMenu}>
+              <span className="link-number">05</span>
+              <span>Find Us</span>
+              <span className="link-arrow">↗</span>
+            </a>
+          </nav>
+
+          <a
+            href="https://wa.me/923168937463"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mobile-cta"
+            onClick={closeMenu}
+          >
+            <span>ORDER ON WHATSAPP</span>
+            <span>↗</span>
           </a>
 
-          <a href="#sports" onClick={closeMenu}>
-            <span>02</span>
-            SPORTS
-          </a>
-
-          <a href="#equipment" onClick={closeMenu}>
-            <span>03</span>
-            EQUIPMENT
-          </a>
-
-          <a href="#order" onClick={closeMenu}>
-            <span>04</span>
-            Order
-          </a>
-
-          <a href="#contact" onClick={closeMenu}>
-            <span>05</span>
-            FIND US
-          </a>
-        </nav>
-
-        <a
-          href="https://wa.me/923158171101"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mobile-order"
-          onClick={closeMenu}
-        >
-          <span>ORDER ON WHATSAPP</span>
-        </a>
+        </div>
       </div>
     </header>
   );

@@ -4,7 +4,7 @@ import About from "./components/About/About";
 import Sports from "./components/Sports/Sports";
 import Equipment from "./components/Equipment/Equipment";
 import Order from "./components/Order/Order";
-import Contact from "./components/Contact/Contact";
+// import Contact from "./components/Contact/Contact";
 import Footer from "./components/Footer/Footer";
 
 import "./App.css";
@@ -20,7 +20,6 @@ function App() {
         <Sports />
         <Equipment />
         <Order />
-        <Contact />
       </main>
 
       <Footer />

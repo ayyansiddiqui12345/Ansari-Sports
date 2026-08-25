@@ -3,30 +3,55 @@ import "./Order.css";
 function Order() {
   return (
     <section className="order" id="order">
+
       <div className="order-container">
 
-        {/* Section Label */}
-        <div className="order-label">
-          <span>04</span>
-          <span className="order-line"></span>
-          <span>ORDER NOW</span>
-        </div>
+        {/* Top Label */}
+        <div className="order-top">
 
-        {/* Main Content */}
-        <div className="order-main">
-
-          <div className="order-heading">
-            <span>READY TO</span>
-            <strong>PLAY?</strong>
+          <div className="order-eyebrow">
+            <span>05</span>
+            <span className="order-line"></span>
+            <span>GET YOUR GEAR</span>
           </div>
 
+          <span className="order-location">
+            KARACHI / PAKISTAN
+          </span>
+
+        </div>
+
+
+        {/* Main */}
+        <div className="order-main">
+
+          {/* Left */}
+          <div className="order-heading">
+
+            <span>READY TO</span>
+
+            <strong>PLAY?</strong>
+
+            <div className="order-heading-mark">
+              PG
+            </div>
+
+          </div>
+
+
+          {/* Right */}
           <div className="order-content">
 
+            <span className="order-small">
+              SIMPLE. DIRECT. PERSONAL.
+            </span>
+
             <p>
-              Find the equipment you need and order directly
-              from Ansari Sports. Contact us on WhatsApp and
-              we'll help you get your game ready.
+              Tell us what you're looking for and our team
+              will help you find the right equipment for your
+              game. Order directly through WhatsApp.
             </p>
+
 
             <a
               href="https://wa.me/923158171101"
@@ -34,23 +59,58 @@ function Order() {
               rel="noopener noreferrer"
               className="order-button"
             >
-              <span>ORDER ON WHATSAPP</span>
+              <span className="order-button-icon">
+                ↗
+              </span>
+
+              <span>
+                ORDER ON WHATSAPP
+              </span>
             </a>
+
+
+            <div className="order-note">
+
+              <span className="order-note-dot"></span>
+
+              <span>
+                WE RESPOND DIRECTLY ON WHATSAPP
+              </span>
+
+            </div>
 
           </div>
 
         </div>
 
-        {/* Bottom Line */}
+
+        {/* Bottom Stats */}
         <div className="order-bottom">
 
-          <span>ANSARI SPORTS SHOP</span>
+          <div>
+            <span>01</span>
+            <p>CHOOSE YOUR GEAR</p>
+          </div>
 
-          <span>YOUR GAME. YOUR GEAR.</span>
+          <div>
+            <span>02</span>
+            <p>SEND US A MESSAGE</p>
+          </div>
+
+          <div>
+            <span>03</span>
+            <p>GET YOUR ORDER</p>
+          </div>
+
+          <div className="order-brand">
+            <strong>PRIME</strong>
+            <span>GEAR</span>
+          </div>
 
         </div>
 
       </div>
+
     </section>
   );
 }

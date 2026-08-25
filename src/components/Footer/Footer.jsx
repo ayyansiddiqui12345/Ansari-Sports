@@ -1,35 +1,67 @@
 import "./Footer.css";
 
 function Footer() {
-  const whatsappUrl = "https://wa.me/923158171101";
+  const whatsappUrl = "https://wa.me/923168937463";
 
   return (
     <footer className="footer">
+
       <div className="footer-container">
 
-        {/* Main Footer */}
+        {/* =================================
+            TOP BRAND STATEMENT
+        ================================= */}
+
+        <div className="footer-hero">
+
+          <div className="footer-hero-label">
+            <span>PRIME GEAR / 2026</span>
+            <span className="footer-hero-line"></span>
+            <span>ONLINE SPORTS EQUIPMENT</span>
+          </div>
+
+          <h2>
+            PLAY AT
+            <span> YOUR PRIME.</span>
+          </h2>
+
+        </div>
+
+
+        {/* =================================
+            MAIN FOOTER
+        ================================= */}
+
         <div className="footer-main">
 
           {/* Brand */}
           <div className="footer-brand">
 
-            <a href="#home" className="footer-logo">
+            <a
+              href="#home"
+              className="footer-logo"
+            >
 
               <span className="footer-logo-mark">
-                <span>A</span>
+                PG
               </span>
 
               <span className="footer-logo-name">
-                <strong>ANSARI</strong>
-                <small>SPORTS SHOP</small>
+                <strong>PRIME</strong>
+                <small>GEAR</small>
               </span>
 
             </a>
 
             <p>
-              Quality sports equipment and accessories
-              for players who take their game seriously.
+              Premium sports equipment and accessories
+              for athletes, players and everyone who
+              takes their game seriously.
             </p>
+
+            <span className="footer-online">
+              ● ONLINE ORDERS AVAILABLE
+            </span>
 
           </div>
 
@@ -38,7 +70,7 @@ function Footer() {
           <div className="footer-section">
 
             <span className="footer-title">
-              NAVIGATION
+              EXPLORE
             </span>
 
             <a href="#about">
@@ -53,48 +85,46 @@ function Footer() {
               Equipment
             </a>
 
-            <a href="#why-us">
-              Why Us
-            </a>
-
-            <a href="#contact">
-              Contact
+            <a href="#order">
+              Order
             </a>
 
           </div>
 
 
           {/* Contact */}
-          <div className="footer-section footer-contact">
+          <div className="footer-section">
 
             <span className="footer-title">
-              CONTACT
+              CONNECT
             </span>
 
-            <p>
-              R-120, Gulshan-e-Millat,
-              <br />
-              near Bagh-e-Korangi,
-              <br />
-              adjacent to Caltex Petrol Pump,
-              <br />
-              Karachi, Pakistan
-            </p>
+            <span className="footer-detail">
+              ONLINE / WHATSAPP
+            </span>
 
             <a
               href={whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="footer-contact-link"
+              className="footer-whatsapp"
             >
               0315 8171101
               <span>↗</span>
             </a>
 
+            <span className="footer-detail footer-delivery">
+              DELIVERY AVAILABLE
+              <br />
+              SHARE YOUR LOCATION
+              <br />
+              FOR ACCURATE DELIVERY
+            </span>
+
           </div>
 
 
-          {/* Order */}
+          {/* Order CTA */}
           <div className="footer-section footer-order">
 
             <span className="footer-title">
@@ -104,7 +134,7 @@ function Footer() {
             <h3>
               GET YOUR
               <br />
-              <span>GAME ON.</span>
+              <span>GEAR ON.</span>
             </h3>
 
             <a
@@ -114,7 +144,10 @@ function Footer() {
               className="footer-order-button"
             >
               <span>ORDER ON WHATSAPP</span>
-              <span>↗</span>
+
+              <span className="footer-button-arrow">
+                ↗
+              </span>
             </a>
 
           </div>
@@ -122,28 +155,36 @@ function Footer() {
         </div>
 
 
-        {/* Divider */}
+        {/* =================================
+            DIVIDER
+        ================================= */}
+
         <div className="footer-divider"></div>
 
 
-        {/* Bottom */}
+        {/* =================================
+            BOTTOM
+        ================================= */}
+
         <div className="footer-bottom">
 
           <span>
-            © {new Date().getFullYear()} ANSARI SPORTS SHOP
+            © {new Date().getFullYear()} PRIME GEAR
           </span>
 
           <span className="footer-tagline">
-            BUILT FOR THE GAME.
+            PLAY AT YOUR PRIME.
           </span>
 
           <a href="#home">
-            BACK TO TOP <span>↑</span>
+            BACK TO TOP
+            <span>↑</span>
           </a>
 
         </div>
 
       </div>
+
     </footer>
   );
 }
